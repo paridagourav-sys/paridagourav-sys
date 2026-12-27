@@ -4,12 +4,18 @@ I'm a research and insights professional. I spent four years at EY's Center for 
 
 Now I write research from public filings and data, and build small tools with Claude and Python to test what I can ship.
 
+Based in Bengaluru. Open to research and insights roles.
+
 ### Recent research
 
 - [Who's paying for the AI build-out?](https://gouravparida.online/research/ai-build-out/) Capital spending at five of the biggest AI spenders reached 95% of their operating cash flow.
 - [What happens to a company when its CEO leaves overnight?](https://gouravparida.online/research/nvidia-ceo-succession/) Eight large companies that faced the same moment.
 - [What one disclosure measure can't tell you about CEO pay](https://gouravparida.online/research/ceo-pay-disclosures/) SEC proxy statements from 197 large S&P 500 companies.
 - [Does it matter if everyone stops playing your game?](https://gouravparida.online/research/game-player-counts/) Why similar player losses mean different things for two hit games.
+
+### Claude Research Lab
+
+[The prompts, checklists and queries behind my research](https://github.com/paridagourav-sys/claude-research-lab), with data you can rerun.
 
 ### Things I've built
 
