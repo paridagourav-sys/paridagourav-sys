@@ -22,6 +22,7 @@ Based in Bengaluru. Open to research and insights roles.
 - [AgroCast](https://agrocast-gourav.vercel.app) forecasts district crop yields from Government of India data. I tested it against "same as last year", which it only just beats. [Code](https://github.com/paridagourav-sys/agrocast)
 - [EcoRisk](https://ecorisk-gourav.vercel.app) scores weather risk for buildings and freight routes. [Code](https://github.com/paridagourav-sys/ecorisk)
 - [Player Spend](https://player-spend-gourav.vercel.app) looks at what players spend on each platform and which US homes are likely to buy games.
+- [Freight operations dashboard](https://github.com/paridagourav-sys/freight-ops-dashboard) turns a fleet's daily spreadsheets into idle time, late lanes, fuel cost and customer concentration. The data in it is invented.
 
 ### Find me
 
