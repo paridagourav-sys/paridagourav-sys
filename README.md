@@ -1,16 +1,24 @@
-## Hi there 👋
+## Hi, I'm Gourav
 
-<!--
-**paridagourav-sys/paridagourav-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a research and insights professional. I spent four years at EY's Center for Executive Leadership, producing executive and market intelligence for the partners who advise Fortune 500 accounts.
 
-Here are some ideas to get you started:
+Now I write research from public filings and data, and build small tools with Claude and Python to test what I can ship.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Recent research
+
+- [Who's paying for the AI build-out?](https://gouravparida.online/research/ai-build-out/) Capital spending at five of the biggest AI spenders reached 95% of their operating cash flow.
+- [What happens to a company when its CEO leaves overnight?](https://gouravparida.online/research/nvidia-ceo-succession/) Eight large companies that faced the same moment.
+- [What one disclosure measure can't tell you about CEO pay](https://gouravparida.online/research/ceo-pay-disclosures/) SEC proxy statements from 197 large S&P 500 companies.
+- [Does it matter if everyone stops playing your game?](https://gouravparida.online/research/game-player-counts/) Why similar player losses mean different things for two hit games.
+
+### Things I've built
+
+- [AgroCast](https://agrocast-gourav.vercel.app) forecasts district crop yields from Government of India data. I tested it against "same as last year", which it only just beats. [Code](https://github.com/paridagourav-sys/agrocast)
+- [EcoRisk](https://ecorisk-gourav.vercel.app) scores weather risk for buildings and freight routes. [Code](https://github.com/paridagourav-sys/ecorisk)
+- [Player Spend](https://player-spend-gourav.vercel.app) looks at what players spend on each platform and which US homes are likely to buy games.
+
+### Find me
+
+[Portfolio](https://gouravparida.online/) · [Substack](https://gouravparida.substack.com) · [LinkedIn](https://www.linkedin.com/in/gourav-parida)
+
+If you research companies for a living, or are trying Claude Code on that kind of work, I'd like to compare notes.
