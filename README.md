@@ -8,7 +8,7 @@ Based in Bengaluru. Open to research and insights roles.
 
 ### Recent research
 
-- [Does a big launch mean a game will last?](https://gouravparida.substack.com/p/does-a-big-launch-mean-a-game-will) Across 1,131 Steam launches, the number that said more came three months later.
+- [Does a big launch mean a game will last?](https://gouravparida.online/research/game-launch-peaks/) Across 1,131 Steam launches, the number that said more came three months later.
 - [Who's paying for the AI build-out?](https://gouravparida.online/research/ai-build-out/) Capital spending at five of the biggest AI spenders reached 95% of their operating cash flow.
 - [What happens to a company when its CEO leaves overnight?](https://gouravparida.online/research/nvidia-ceo-succession/) Eight large companies that faced the same moment.
 - [What one disclosure measure can't tell you about CEO pay](https://gouravparida.online/research/ceo-pay-disclosures/) SEC proxy statements from 197 large S&P 500 companies.
