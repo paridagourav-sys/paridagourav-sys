@@ -18,6 +18,12 @@ Based in Bengaluru. Open to research and insights roles.
 
 [The prompts, checklists and queries behind my research](https://github.com/paridagourav-sys/claude-research-lab), with data you can rerun.
 
+### Open-source contributions
+
+- [esploro-group/bondfoundry#270](https://github.com/esploro-group/bondfoundry/pull/270) (merged) — Pinned the quickstart valuation date for reproducible bond pricing, documented the `$1,000,000` policy-gate dry run, and separated the optional Claude Code MCP step.
+- [dgunning/edgartools#2270](https://github.com/dgunning/edgartools/pull/2270) (open) — Fixed `extract_voting_proposals()` dropping shareholder proposals with shared 40-character prefixes, emitting horizontal rules as titles, and misclassifying `"Elect as Directors"` / `"shareowner proposal"` on Amazon and Coca-Cola 2026 DEF 14As.
+- [KalarisLabs/research-agent-skills#2154](https://github.com/KalarisLabs/research-agent-skills/pull/2154) (open) — Updated the `mixed-effects-models` skill description for agent routing (4 → 0 misses on the pending trigger benchmark) and rebuilt the catalog and docs.
+
 ### Things I've built
 
 - [AgroCast](https://agrocast-gourav.vercel.app) forecasts district crop yields from Government of India data. I tested it against "same as last year", which it only just beats. [Code](https://github.com/paridagourav-sys/agrocast)
