@@ -20,10 +20,18 @@ Based in Bengaluru. Open to research and insights roles.
 
 ### Open-source contributions
 
-In [edgartools](https://github.com/dgunning/edgartools), a Python library for reading SEC filings:
+**Merged:**
 
-- [Reported a bug](https://github.com/dgunning/edgartools/issues/2272) where it can pair one CEO's name with another's pay, checked against seven filings. (open)
-- [Proposed a fix](https://github.com/dgunning/edgartools/pull/2270) for shareholder proposals it was dropping from proxy statements. (open)
+- [edgartools#2270](https://github.com/dgunning/edgartools/pull/2270) — fixed dropped shareholder proposals and rule-line descriptions in proxy statements (checked on Amazon and Coca-Cola 2026 DEF 14As).
+- [autoxgb#636](https://github.com/esploro-group/autoxgb/pull/636) & [autoxgb#637](https://github.com/esploro-group/autoxgb/pull/637) — leakage detection and stability-label fixes.
+- [bondfoundry#270](https://github.com/esploro-group/bondfoundry/pull/270) — pinned valuation date and clarified quickstart docs.
+
+**Open:**
+
+- [edgartools#2279](https://github.com/dgunning/edgartools/pull/2279) — stops proxy-card `AGAINST` recommendations from bleeding into management proposals ([#2278](https://github.com/dgunning/edgartools/issues/2278)).
+- [edgartools#2272](https://github.com/dgunning/edgartools/issues/2272) — bug report where one CEO's name can pair with another's pay, checked against seven filings.
+- [deskstack#66](https://github.com/joaquimmj/deskstack/pull/66) & [deskstack#67](https://github.com/joaquimmj/deskstack/pull/67) — snapshot age in `data_status`, plus FedEx (May FYE) SEC fixtures and 10 filing-backed golden questions.
+- [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) — [#2154](https://github.com/KalarisLabs/research-agent-skills/pull/2154), [#2158](https://github.com/KalarisLabs/research-agent-skills/pull/2158), [#2159](https://github.com/KalarisLabs/research-agent-skills/pull/2159), [#2160](https://github.com/KalarisLabs/research-agent-skills/pull/2160).
 
 ### Things I've built
 
