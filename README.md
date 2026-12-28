@@ -20,9 +20,10 @@ Based in Bengaluru. Open to research and insights roles.
 
 ### Open-source contributions
 
-- [esploro-group/bondfoundry#270](https://github.com/esploro-group/bondfoundry/pull/270) (merged) — Pinned the quickstart valuation date for reproducible bond pricing, documented the `$1,000,000` policy-gate dry run, and separated the optional Claude Code MCP step.
-- [dgunning/edgartools#2270](https://github.com/dgunning/edgartools/pull/2270) (open) — Fixed `extract_voting_proposals()` dropping shareholder proposals with shared 40-character prefixes, emitting horizontal rules as titles, and misclassifying `"Elect as Directors"` / `"shareowner proposal"` on Amazon and Coca-Cola 2026 DEF 14As.
-- [KalarisLabs/research-agent-skills#2154](https://github.com/KalarisLabs/research-agent-skills/pull/2154) (open) — Updated the `mixed-effects-models` skill description for agent routing (4 → 0 misses on the pending trigger benchmark) and rebuilt the catalog and docs.
+In [edgartools](https://github.com/dgunning/edgartools), a Python library for reading SEC filings:
+
+- [Reported a bug](https://github.com/dgunning/edgartools/issues/2272) where it can pair one CEO's name with another's pay, checked against seven filings. (open)
+- [Proposed a fix](https://github.com/dgunning/edgartools/pull/2270) for shareholder proposals it was dropping from proxy statements. (open)
 
 ### Things I've built
 
