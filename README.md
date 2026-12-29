@@ -23,6 +23,7 @@ Based in Bengaluru. Open to research and insights roles.
 **Merged:**
 
 - [edgartools#2270](https://github.com/dgunning/edgartools/pull/2270), [#2279](https://github.com/dgunning/edgartools/pull/2279), [#2280](https://github.com/dgunning/edgartools/pull/2280) — proxy-statement proposal parsing and recommendation scoping (Amazon, Coca-Cola, Nvidia, Ford, Microsoft, Costco, Macy's), plus TTM net income fix when a 10-K repeats full-year net income as Q4 (Tractor Supply FY2025).
+- [lexcore#173](https://github.com/esploro-group/lexcore/pull/173) — pinned EU MAR (Regulation (EU) No 596/2014, CELEX `32014R0596`, consolidated `2026-06-05`, 633 provisions) via the `eurlex` connector ([#106](https://github.com/esploro-group/lexcore/issues/106)).
 - [research-agent-skills](https://github.com/KalarisLabs/research-agent-skills) — [#2154](https://github.com/KalarisLabs/research-agent-skills/pull/2154), [#2158](https://github.com/KalarisLabs/research-agent-skills/pull/2158), [#2159](https://github.com/KalarisLabs/research-agent-skills/pull/2159), [#2160](https://github.com/KalarisLabs/research-agent-skills/pull/2160) — skill guidance, trigger routing, and dependency-free `--help` fixes.
 - [autoxgb#636](https://github.com/esploro-group/autoxgb/pull/636) & [autoxgb#637](https://github.com/esploro-group/autoxgb/pull/637) — leakage detection and stability-label fixes.
 - [bondfoundry#270](https://github.com/esploro-group/bondfoundry/pull/270) — pinned valuation date and clarified quickstart docs.
@@ -31,7 +32,6 @@ Based in Bengaluru. Open to research and insights roles.
 
 - [QuantEcon.py#1020](https://github.com/QuantEcon/QuantEcon.py/pull/1020) — aligns runtime dependency floors (`numba>=0.61.0`, `numpy>=1.26.0`, `scipy>=1.11.2`) with Python 3.12+ and `lcp_lemke` compatibility ([#869](https://github.com/QuantEcon/QuantEcon.py/issues/869)).
 - [deskstack#66](https://github.com/joaquimmj/deskstack/pull/66) & [deskstack#67](https://github.com/joaquimmj/deskstack/pull/67) — snapshot age in `data_status`, plus FedEx (May FYE) SEC fixtures and 10 filing-backed golden questions.
-- [lexcore#106](https://github.com/esploro-group/lexcore/issues/106) — assigned to pin EU MAR (`32014R0596`) via the `eurlex` connector.
 - [edgartools#2272](https://github.com/dgunning/edgartools/issues/2272) — bug report where one CEO's name can pair with another's pay, checked against seven filings.
 
 ### Things I've built
